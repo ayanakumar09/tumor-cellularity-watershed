@@ -1,0 +1,15 @@
+# data and run outputs (never commit challenge data)
+/data/
+/outputs/
+*.pth
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+.ipynb_checkpoints/
+
+# system
+.DS_Store

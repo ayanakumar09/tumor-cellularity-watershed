@@ -1,0 +1,19 @@
+# Paths are relative to the folder you run from. Any setting in
+# src/tumor_cellularity/config.py can be added here.
+gt_excel: data/Tumor_cellularity_mpp.xlsx
+image_dir: data/images
+tumor_mask_dir: data/masks/tumor
+nontumor_mask_dir: data/masks/nontumor
+output_dir: outputs
+
+seed: 42
+n_folds: 5
+epochs: 100
+batch_size: 4
+lr: 1.0e-4
+
+r_min: 3
+r_max: 15
+tile: 32
+fixed_r: 10
+exclude_border: false

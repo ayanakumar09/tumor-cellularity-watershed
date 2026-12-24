@@ -1,0 +1,9 @@
+exclude_border,adaptive,best_fixed,mae_adaptive,mae_best_fixed,diff,ci_lo,ci_hi,adaptive_significantly_better
+False,adaptive r=3-15,fixed r=5 (tiled),10.49,10.30,0.19,-0.27,0.66,False
+False,adaptive r=3-10,fixed r=5 (tiled),10.39,10.30,0.09,-0.19,0.38,False
+False,adaptive r=5-15,fixed r=5 (tiled),10.53,10.30,0.23,-0.27,0.72,False
+False,adaptive r=3-15 + cross-tile suppression,fixed r=5 (tiled),10.23,10.30,-0.07,-0.70,0.56,False
+True,adaptive r=3-15,fixed r=3 (tiled),13.33,10.63,2.70,0.33,4.97,False
+True,adaptive r=3-10,fixed r=3 (tiled),11.77,10.63,1.15,-0.48,2.77,False
+True,adaptive r=5-15,fixed r=3 (tiled),13.52,10.63,2.89,0.42,5.22,False
+True,adaptive r=3-15 + cross-tile suppression,fixed r=3 (tiled),13.28,10.63,2.65,0.28,4.91,False

@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tumor-cellularity"
+version = "0.1.0"
+description = "Comparing watershed strategies for tumor cellularity estimation in pancreatic cancer"
+requires-python = ">=3.10"
+classifiers = ["Private :: Do Not Upload"]
+dynamic = ["dependencies"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+tumor-cellularity = "tumor_cellularity.cli:main"
+
+[tool.setuptools.dynamic]
+dependencies = { file = ["requirements.txt"] }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

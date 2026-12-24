@@ -1,0 +1,343 @@
+torch available: True | device: cuda
+ground truth: 53 cases | TC 9-94% | mean 48.8%
+timing the first case:
+  probe tr_c001 image: 1.06s, shape (1024, 1024, 3)
+  probe tr_c001 tumor mask: 1.98s, shape (1024, 1024)
+  probe tr_c001 non-tumor mask: 1.32s, shape (1024, 1024)
+  loaded 53/53 cases (61s)
+loaded 53 cases | cases with tumor/non-tumor overlap: 9
+image size of first case: (1024, 1024, 3)
+fold 0: train 35 | val 7 | test 11
+fold 1: train 35 | val 7 | test 11
+fold 2: train 35 | val 7 | test 11
+fold 3: train 36 | val 7 | test 10
+fold 4: train 36 | val 7 | test 10
+
+===== FOLD 1/5 =====
+  patches: train 222 | val 28
+Downloading: "https://download.pytorch.org/models/resnet34-b627a593.pth" to /root/.cache/torch/hub/checkpoints/resnet34-b627a593.pth
+100%|██████████| 83.3M/83.3M [00:00<00:00, 202MB/s]
+    [fold0] ep   1/100 train 1.954 val 1.911 Dice tum 0.193 cell 0.248 (14s)
+    [fold0] ep   5/100 train 1.730 val 1.723 Dice tum 0.395 cell 0.439 (66s)
+    [fold0] ep  10/100 train 1.619 val 1.626 Dice tum 0.420 cell 0.479 (131s)
+    [fold0] ep  15/100 train 1.525 val 1.565 Dice tum 0.476 cell 0.512 (197s)
+    [fold0] ep  20/100 train 1.433 val 1.503 Dice tum 0.475 cell 0.510 (263s)
+    [fold0] ep  25/100 train 1.358 val 1.470 Dice tum 0.478 cell 0.505 (329s)
+    [fold0] ep  30/100 train 1.313 val 1.509 Dice tum 0.434 cell 0.481 (394s)
+    [fold0] ep  35/100 train 1.258 val 1.538 Dice tum 0.392 cell 0.457 (460s)
+    [fold0] ep  40/100 train 1.216 val 1.482 Dice tum 0.434 cell 0.486 (527s)
+    [fold0] ep  45/100 train 1.188 val 1.545 Dice tum 0.396 cell 0.454 (593s)
+    [fold0] ep  50/100 train 1.164 val 1.504 Dice tum 0.431 cell 0.477 (658s)
+    [fold0] ep  55/100 train 1.128 val 1.534 Dice tum 0.419 cell 0.461 (723s)
+    [fold0] ep  60/100 train 1.106 val 1.549 Dice tum 0.414 cell 0.455 (788s)
+    [fold0] ep  65/100 train 1.095 val 1.605 Dice tum 0.381 cell 0.437 (854s)
+    [fold0] ep  70/100 train 1.064 val 1.554 Dice tum 0.414 cell 0.455 (921s)
+    [fold0] ep  75/100 train 1.062 val 1.539 Dice tum 0.416 cell 0.461 (986s)
+    [fold0] ep  80/100 train 1.055 val 1.558 Dice tum 0.411 cell 0.453 (1052s)
+    [fold0] ep  85/100 train 1.048 val 1.639 Dice tum 0.372 cell 0.425 (1119s)
+    [fold0] ep  90/100 train 1.069 val 1.598 Dice tum 0.393 cell 0.441 (1184s)
+    [fold0] ep  95/100 train 1.045 val 1.569 Dice tum 0.404 cell 0.451 (1249s)
+    [fold0] ep 100/100 train 1.034 val 1.570 Dice tum 0.405 cell 0.447 (1314s)
+    [resized_fold0] ep   1/100 train 1.944 val 1.883 Dice tum 0.000 cell 0.000 (3s)
+    [resized_fold0] ep   5/100 train 1.842 val 1.764 Dice tum 0.397 cell 0.479 (14s)
+    [resized_fold0] ep  10/100 train 1.775 val 1.733 Dice tum 0.325 cell 0.443 (28s)
+    [resized_fold0] ep  15/100 train 1.731 val 1.702 Dice tum 0.364 cell 0.471 (42s)
+    [resized_fold0] ep  20/100 train 1.725 val 1.719 Dice tum 0.333 cell 0.450 (55s)
+    [resized_fold0] ep  25/100 train 1.683 val 1.735 Dice tum 0.309 cell 0.435 (69s)
+    [resized_fold0] ep  30/100 train 1.671 val 1.742 Dice tum 0.325 cell 0.430 (83s)
+    [resized_fold0] ep  35/100 train 1.660 val 1.720 Dice tum 0.315 cell 0.449 (96s)
+    [resized_fold0] ep  40/100 train 1.655 val 1.728 Dice tum 0.267 cell 0.408 (110s)
+    [resized_fold0] ep  45/100 train 1.629 val 1.655 Dice tum 0.392 cell 0.476 (124s)
+    [resized_fold0] ep  50/100 train 1.626 val 1.666 Dice tum 0.370 cell 0.470 (138s)
+    [resized_fold0] ep  55/100 train 1.598 val 1.671 Dice tum 0.374 cell 0.456 (151s)
+    [resized_fold0] ep  60/100 train 1.609 val 1.672 Dice tum 0.369 cell 0.449 (165s)
+    [resized_fold0] ep  65/100 train 1.583 val 1.689 Dice tum 0.335 cell 0.432 (179s)
+    [resized_fold0] ep  70/100 train 1.564 val 1.653 Dice tum 0.394 cell 0.463 (192s)
+    [resized_fold0] ep  75/100 train 1.559 val 1.684 Dice tum 0.347 cell 0.427 (206s)
+    [resized_fold0] ep  80/100 train 1.559 val 1.665 Dice tum 0.381 cell 0.447 (220s)
+    [resized_fold0] ep  85/100 train 1.541 val 1.681 Dice tum 0.363 cell 0.433 (233s)
+    [resized_fold0] ep  90/100 train 1.547 val 1.676 Dice tum 0.367 cell 0.436 (247s)
+    [resized_fold0] ep  95/100 train 1.542 val 1.688 Dice tum 0.348 cell 0.422 (260s)
+    [resized_fold0] ep 100/100 train 1.559 val 1.679 Dice tum 0.363 cell 0.432 (274s)
+
+===== FOLD 2/5 =====
+  patches: train 227 | val 28
+    [fold1] ep   1/100 train 1.869 val 1.864 Dice tum 0.326 cell 0.344 (13s)
+    [fold1] ep   5/100 train 1.635 val 1.731 Dice tum 0.374 cell 0.410 (64s)
+    [fold1] ep  10/100 train 1.523 val 1.594 Dice tum 0.463 cell 0.506 (129s)
+    [fold1] ep  15/100 train 1.445 val 1.543 Dice tum 0.479 cell 0.523 (193s)
+    [fold1] ep  20/100 train 1.368 val 1.534 Dice tum 0.428 cell 0.501 (255s)
+    [fold1] ep  25/100 train 1.310 val 1.552 Dice tum 0.373 cell 0.500 (317s)
+    [fold1] ep  30/100 train 1.270 val 1.617 Dice tum 0.324 cell 0.469 (382s)
+    [fold1] ep  35/100 train 1.227 val 1.635 Dice tum 0.308 cell 0.455 (447s)
+    [fold1] ep  40/100 train 1.200 val 1.594 Dice tum 0.355 cell 0.446 (512s)
+    [fold1] ep  45/100 train 1.173 val 1.581 Dice tum 0.365 cell 0.459 (578s)
+    [fold1] ep  50/100 train 1.152 val 1.591 Dice tum 0.357 cell 0.461 (643s)
+    [fold1] ep  55/100 train 1.122 val 1.534 Dice tum 0.396 cell 0.487 (709s)
+    [fold1] ep  60/100 train 1.115 val 1.622 Dice tum 0.332 cell 0.454 (774s)
+    [fold1] ep  65/100 train 1.087 val 1.580 Dice tum 0.382 cell 0.468 (840s)
+    [fold1] ep  70/100 train 1.063 val 1.621 Dice tum 0.350 cell 0.445 (905s)
+    [fold1] ep  75/100 train 1.052 val 1.620 Dice tum 0.351 cell 0.452 (970s)
+    [fold1] ep  80/100 train 1.047 val 1.656 Dice tum 0.330 cell 0.434 (1036s)
+    [fold1] ep  85/100 train 1.022 val 1.650 Dice tum 0.330 cell 0.432 (1101s)
+    [fold1] ep  90/100 train 1.035 val 1.632 Dice tum 0.347 cell 0.448 (1166s)
+    [fold1] ep  95/100 train 1.041 val 1.640 Dice tum 0.339 cell 0.445 (1231s)
+    [fold1] ep 100/100 train 1.030 val 1.654 Dice tum 0.332 cell 0.431 (1294s)
+    [resized_fold1] ep   1/100 train 1.971 val 1.944 Dice tum 0.111 cell 0.000 (3s)
+    [resized_fold1] ep   5/100 train 1.876 val 1.857 Dice tum 0.164 cell 0.433 (14s)
+    [resized_fold1] ep  10/100 train 1.787 val 1.793 Dice tum 0.352 cell 0.440 (28s)
+    [resized_fold1] ep  15/100 train 1.746 val 1.782 Dice tum 0.374 cell 0.443 (41s)
+    [resized_fold1] ep  20/100 train 1.734 val 1.747 Dice tum 0.397 cell 0.466 (55s)
+    [resized_fold1] ep  25/100 train 1.710 val 1.775 Dice tum 0.353 cell 0.435 (67s)
+    [resized_fold1] ep  30/100 train 1.677 val 1.748 Dice tum 0.383 cell 0.455 (80s)
+    [resized_fold1] ep  35/100 train 1.668 val 1.765 Dice tum 0.343 cell 0.424 (93s)
+    [resized_fold1] ep  40/100 train 1.659 val 1.742 Dice tum 0.384 cell 0.458 (106s)
+    [resized_fold1] ep  45/100 train 1.633 val 1.766 Dice tum 0.343 cell 0.427 (119s)
+    [resized_fold1] ep  50/100 train 1.628 val 1.757 Dice tum 0.339 cell 0.434 (132s)
+    [resized_fold1] ep  55/100 train 1.616 val 1.764 Dice tum 0.326 cell 0.417 (145s)
+    [resized_fold1] ep  60/100 train 1.601 val 1.799 Dice tum 0.273 cell 0.360 (158s)
+    [resized_fold1] ep  65/100 train 1.583 val 1.759 Dice tum 0.328 cell 0.421 (171s)
+    [resized_fold1] ep  70/100 train 1.599 val 1.764 Dice tum 0.318 cell 0.409 (184s)
+    [resized_fold1] ep  75/100 train 1.585 val 1.776 Dice tum 0.303 cell 0.395 (197s)
+    [resized_fold1] ep  80/100 train 1.586 val 1.750 Dice tum 0.333 cell 0.428 (210s)
+    [resized_fold1] ep  85/100 train 1.563 val 1.763 Dice tum 0.319 cell 0.413 (223s)
+    [resized_fold1] ep  90/100 train 1.575 val 1.761 Dice tum 0.322 cell 0.411 (237s)
+    [resized_fold1] ep  95/100 train 1.569 val 1.766 Dice tum 0.314 cell 0.406 (250s)
+    [resized_fold1] ep 100/100 train 1.569 val 1.762 Dice tum 0.326 cell 0.412 (263s)
+
+===== FOLD 3/5 =====
+  patches: train 241 | val 28
+    [fold2] ep   1/100 train 1.890 val 1.914 Dice tum 0.134 cell 0.377 (13s)
+    [fold2] ep   5/100 train 1.663 val 1.737 Dice tum 0.325 cell 0.466 (66s)
+    [fold2] ep  10/100 train 1.554 val 1.627 Dice tum 0.377 cell 0.484 (130s)
+    [fold2] ep  15/100 train 1.461 val 1.553 Dice tum 0.404 cell 0.482 (195s)
+    [fold2] ep  20/100 train 1.386 val 1.529 Dice tum 0.405 cell 0.485 (259s)
+    [fold2] ep  25/100 train 1.337 val 1.465 Dice tum 0.415 cell 0.503 (324s)
+    [fold2] ep  30/100 train 1.283 val 1.509 Dice tum 0.380 cell 0.471 (388s)
+    [fold2] ep  35/100 train 1.245 val 1.487 Dice tum 0.386 cell 0.471 (453s)
+    [fold2] ep  40/100 train 1.215 val 1.430 Dice tum 0.424 cell 0.482 (518s)
+    [fold2] ep  45/100 train 1.188 val 1.450 Dice tum 0.416 cell 0.483 (583s)
+    [fold2] ep  50/100 train 1.154 val 1.425 Dice tum 0.429 cell 0.482 (650s)
+    [fold2] ep  55/100 train 1.144 val 1.457 Dice tum 0.400 cell 0.471 (716s)
+    [fold2] ep  60/100 train 1.116 val 1.456 Dice tum 0.415 cell 0.470 (781s)
+    [fold2] ep  65/100 train 1.101 val 1.446 Dice tum 0.423 cell 0.470 (846s)
+    [fold2] ep  70/100 train 1.101 val 1.438 Dice tum 0.424 cell 0.474 (912s)
+    [fold2] ep  75/100 train 1.071 val 1.440 Dice tum 0.420 cell 0.473 (977s)
+    [fold2] ep  80/100 train 1.045 val 1.497 Dice tum 0.392 cell 0.449 (1042s)
+    [fold2] ep  85/100 train 1.041 val 1.463 Dice tum 0.408 cell 0.462 (1108s)
+    [fold2] ep  90/100 train 1.049 val 1.443 Dice tum 0.418 cell 0.469 (1173s)
+    [fold2] ep  95/100 train 1.034 val 1.481 Dice tum 0.398 cell 0.455 (1237s)
+    [fold2] ep 100/100 train 1.039 val 1.457 Dice tum 0.410 cell 0.465 (1302s)
+    [resized_fold2] ep   1/100 train 1.935 val 1.981 Dice tum 0.000 cell 0.128 (3s)
+    [resized_fold2] ep   5/100 train 1.841 val 1.901 Dice tum 0.230 cell 0.221 (14s)
+    [resized_fold2] ep  10/100 train 1.786 val 1.876 Dice tum 0.217 cell 0.319 (28s)
+    [resized_fold2] ep  15/100 train 1.744 val 1.812 Dice tum 0.269 cell 0.384 (42s)
+    [resized_fold2] ep  20/100 train 1.714 val 1.801 Dice tum 0.285 cell 0.408 (56s)
+    [resized_fold2] ep  25/100 train 1.694 val 1.826 Dice tum 0.263 cell 0.360 (69s)
+    [resized_fold2] ep  30/100 train 1.680 val 1.778 Dice tum 0.310 cell 0.401 (83s)
+    [resized_fold2] ep  35/100 train 1.676 val 1.779 Dice tum 0.308 cell 0.401 (96s)
+    [resized_fold2] ep  40/100 train 1.643 val 1.757 Dice tum 0.324 cell 0.433 (110s)
+    [resized_fold2] ep  45/100 train 1.616 val 1.767 Dice tum 0.287 cell 0.398 (124s)
+    [resized_fold2] ep  50/100 train 1.595 val 1.782 Dice tum 0.288 cell 0.383 (137s)
+    [resized_fold2] ep  55/100 train 1.604 val 1.749 Dice tum 0.323 cell 0.414 (151s)
+    [resized_fold2] ep  60/100 train 1.582 val 1.756 Dice tum 0.319 cell 0.406 (164s)
+    [resized_fold2] ep  65/100 train 1.565 val 1.753 Dice tum 0.308 cell 0.405 (178s)
+    [resized_fold2] ep  70/100 train 1.563 val 1.746 Dice tum 0.317 cell 0.408 (191s)
+    [resized_fold2] ep  75/100 train 1.555 val 1.750 Dice tum 0.322 cell 0.404 (204s)
+    [resized_fold2] ep  80/100 train 1.547 val 1.749 Dice tum 0.319 cell 0.410 (218s)
+    [resized_fold2] ep  85/100 train 1.545 val 1.740 Dice tum 0.325 cell 0.411 (231s)
+    [resized_fold2] ep  90/100 train 1.526 val 1.741 Dice tum 0.322 cell 0.410 (245s)
+    [resized_fold2] ep  95/100 train 1.534 val 1.740 Dice tum 0.320 cell 0.409 (258s)
+    [resized_fold2] ep 100/100 train 1.543 val 1.741 Dice tum 0.325 cell 0.412 (272s)
+
+===== FOLD 4/5 =====
+  patches: train 226 | val 28
+    [fold3] ep   1/100 train 1.887 val 1.898 Dice tum 0.122 cell 0.335 (13s)
+    [fold3] ep   5/100 train 1.678 val 1.753 Dice tum 0.289 cell 0.429 (62s)
+    [fold3] ep  10/100 train 1.573 val 1.646 Dice tum 0.397 cell 0.490 (127s)
+    [fold3] ep  15/100 train 1.481 val 1.592 Dice tum 0.386 cell 0.501 (190s)
+    [fold3] ep  20/100 train 1.403 val 1.520 Dice tum 0.425 cell 0.530 (253s)
+    [fold3] ep  25/100 train 1.340 val 1.503 Dice tum 0.424 cell 0.517 (317s)
+    [fold3] ep  30/100 train 1.288 val 1.490 Dice tum 0.419 cell 0.515 (379s)
+    [fold3] ep  35/100 train 1.244 val 1.497 Dice tum 0.426 cell 0.508 (442s)
+    [fold3] ep  40/100 train 1.199 val 1.482 Dice tum 0.428 cell 0.514 (504s)
+    [fold3] ep  45/100 train 1.174 val 1.496 Dice tum 0.402 cell 0.508 (565s)
+    [fold3] ep  50/100 train 1.142 val 1.479 Dice tum 0.438 cell 0.513 (627s)
+    [fold3] ep  55/100 train 1.119 val 1.446 Dice tum 0.435 cell 0.523 (689s)
+    [fold3] ep  60/100 train 1.080 val 1.478 Dice tum 0.424 cell 0.514 (751s)
+    [fold3] ep  70/100 train 1.061 val 1.504 Dice tum 0.421 cell 0.499 (875s)
+    [fold3] ep  75/100 train 1.042 val 1.490 Dice tum 0.418 cell 0.506 (937s)
+    [fold3] ep  80/100 train 1.028 val 1.473 Dice tum 0.433 cell 0.515 (1000s)
+    [fold3] ep  85/100 train 1.022 val 1.498 Dice tum 0.418 cell 0.511 (1062s)
+    [fold3] ep  90/100 train 1.010 val 1.512 Dice tum 0.416 cell 0.504 (1125s)
+    [fold3] ep  95/100 train 0.995 val 1.496 Dice tum 0.420 cell 0.507 (1187s)
+    [fold3] ep 100/100 train 1.024 val 1.498 Dice tum 0.419 cell 0.505 (1248s)
+    [resized_fold3] ep   1/100 train 1.981 val 1.949 Dice tum 0.000 cell 0.153 (3s)
+    [resized_fold3] ep   5/100 train 1.889 val 1.874 Dice tum 0.245 cell 0.290 (15s)
+    [resized_fold3] ep  10/100 train 1.826 val 1.801 Dice tum 0.343 cell 0.428 (30s)
+    [resized_fold3] ep  15/100 train 1.802 val 1.778 Dice tum 0.357 cell 0.438 (45s)
+    [resized_fold3] ep  20/100 train 1.767 val 1.778 Dice tum 0.332 cell 0.432 (59s)
+    [resized_fold3] ep  25/100 train 1.751 val 1.753 Dice tum 0.354 cell 0.428 (74s)
+    [resized_fold3] ep  30/100 train 1.726 val 1.754 Dice tum 0.336 cell 0.449 (89s)
+    [resized_fold3] ep  35/100 train 1.717 val 1.737 Dice tum 0.352 cell 0.456 (103s)
+    [resized_fold3] ep  40/100 train 1.693 val 1.736 Dice tum 0.348 cell 0.433 (118s)
+    [resized_fold3] ep  45/100 train 1.671 val 1.731 Dice tum 0.344 cell 0.445 (132s)
+    [resized_fold3] ep  50/100 train 1.666 val 1.753 Dice tum 0.300 cell 0.429 (146s)
+    [resized_fold3] ep  55/100 train 1.647 val 1.734 Dice tum 0.340 cell 0.435 (161s)
+    [resized_fold3] ep  60/100 train 1.640 val 1.715 Dice tum 0.355 cell 0.439 (175s)
+    [resized_fold3] ep  65/100 train 1.619 val 1.723 Dice tum 0.348 cell 0.451 (190s)
+    [resized_fold3] ep  70/100 train 1.628 val 1.735 Dice tum 0.313 cell 0.444 (204s)
+    [resized_fold3] ep  75/100 train 1.606 val 1.726 Dice tum 0.338 cell 0.441 (219s)
+    [resized_fold3] ep  80/100 train 1.601 val 1.718 Dice tum 0.340 cell 0.444 (233s)
+    [resized_fold3] ep  85/100 train 1.613 val 1.729 Dice tum 0.325 cell 0.436 (248s)
+    [resized_fold3] ep  90/100 train 1.607 val 1.722 Dice tum 0.335 cell 0.444 (262s)
+    [resized_fold3] ep  95/100 train 1.601 val 1.719 Dice tum 0.333 cell 0.441 (276s)
+    [resized_fold3] ep 100/100 train 1.613 val 1.715 Dice tum 0.339 cell 0.443 (291s)
+
+===== FOLD 5/5 =====
+  patches: train 239 | val 28
+    [fold4] ep   1/100 train 1.866 val 1.853 Dice tum 0.215 cell 0.375 (13s)
+    [fold4] ep   5/100 train 1.657 val 1.666 Dice tum 0.374 cell 0.468 (65s)
+    [fold4] ep  10/100 train 1.532 val 1.578 Dice tum 0.419 cell 0.481 (130s)
+    [fold4] ep  15/100 train 1.429 val 1.488 Dice tum 0.445 cell 0.505 (194s)
+    [fold4] ep  20/100 train 1.358 val 1.440 Dice tum 0.462 cell 0.501 (258s)
+    [fold4] ep  25/100 train 1.301 val 1.526 Dice tum 0.366 cell 0.447 (322s)
+    [fold4] ep  30/100 train 1.261 val 1.431 Dice tum 0.428 cell 0.479 (386s)
+    [fold4] ep  35/100 train 1.223 val 1.493 Dice tum 0.381 cell 0.451 (449s)
+    [fold4] ep  40/100 train 1.187 val 1.488 Dice tum 0.403 cell 0.456 (513s)
+    [fold4] ep  45/100 train 1.177 val 1.463 Dice tum 0.399 cell 0.464 (576s)
+    [fold4] ep  50/100 train 1.149 val 1.464 Dice tum 0.413 cell 0.466 (640s)
+    [fold4] ep  55/100 train 1.135 val 1.582 Dice tum 0.342 cell 0.420 (706s)
+    [fold4] ep  60/100 train 1.111 val 1.557 Dice tum 0.377 cell 0.430 (771s)
+    [fold4] ep  65/100 train 1.090 val 1.479 Dice tum 0.403 cell 0.461 (837s)
+    [fold4] ep  70/100 train 1.070 val 1.569 Dice tum 0.356 cell 0.433 (902s)
+    [fold4] ep  75/100 train 1.069 val 1.545 Dice tum 0.366 cell 0.438 (966s)
+    [fold4] ep  80/100 train 1.058 val 1.592 Dice tum 0.351 cell 0.422 (1031s)
+    [fold4] ep  85/100 train 1.050 val 1.526 Dice tum 0.378 cell 0.446 (1095s)
+    [fold4] ep  90/100 train 1.037 val 1.541 Dice tum 0.372 cell 0.442 (1160s)
+    [fold4] ep  95/100 train 1.049 val 1.585 Dice tum 0.343 cell 0.429 (1225s)
+    [fold4] ep 100/100 train 1.040 val 1.583 Dice tum 0.348 cell 0.426 (1290s)
+    [resized_fold4] ep   1/100 train 1.957 val 1.909 Dice tum 0.000 cell 0.171 (3s)
+    [resized_fold4] ep   5/100 train 1.852 val 1.801 Dice tum 0.362 cell 0.282 (15s)
+    [resized_fold4] ep  10/100 train 1.783 val 1.792 Dice tum 0.335 cell 0.385 (29s)
+    [resized_fold4] ep  15/100 train 1.748 val 1.727 Dice tum 0.371 cell 0.438 (44s)
+    [resized_fold4] ep  20/100 train 1.719 val 1.728 Dice tum 0.341 cell 0.449 (58s)
+    [resized_fold4] ep  25/100 train 1.694 val 1.697 Dice tum 0.400 cell 0.437 (73s)
+    [resized_fold4] ep  30/100 train 1.666 val 1.707 Dice tum 0.322 cell 0.463 (87s)
+    [resized_fold4] ep  35/100 train 1.654 val 1.681 Dice tum 0.394 cell 0.448 (101s)
+    [resized_fold4] ep  40/100 train 1.639 val 1.722 Dice tum 0.271 cell 0.438 (115s)
+    [resized_fold4] ep  45/100 train 1.610 val 1.697 Dice tum 0.330 cell 0.435 (129s)
+    [resized_fold4] ep  50/100 train 1.601 val 1.675 Dice tum 0.356 cell 0.459 (143s)
+    [resized_fold4] ep  55/100 train 1.584 val 1.697 Dice tum 0.329 cell 0.430 (157s)
+    [resized_fold4] ep  60/100 train 1.578 val 1.679 Dice tum 0.338 cell 0.438 (172s)
+    [resized_fold4] ep  65/100 train 1.556 val 1.672 Dice tum 0.371 cell 0.431 (186s)
+    [resized_fold4] ep  70/100 train 1.545 val 1.648 Dice tum 0.395 cell 0.446 (200s)
+    [resized_fold4] ep  75/100 train 1.544 val 1.680 Dice tum 0.331 cell 0.437 (214s)
+    [resized_fold4] ep  80/100 train 1.534 val 1.678 Dice tum 0.342 cell 0.436 (228s)
+    [resized_fold4] ep  85/100 train 1.529 val 1.661 Dice tum 0.372 cell 0.438 (242s)
+    [resized_fold4] ep  90/100 train 1.536 val 1.668 Dice tum 0.352 cell 0.437 (256s)
+    [resized_fold4] ep  95/100 train 1.515 val 1.668 Dice tum 0.351 cell 0.435 (270s)
+    [resized_fold4] ep 100/100 train 1.537 val 1.676 Dice tum 0.338 cell 0.431 (284s)
+
+out-of-fold maps ready for 53 cases | elapsed 132.2 min
+evaluating all methods on out-of-fold maps ...
+
+                                            method  annotation_at_inference   MAE  RMSE  Bias  Over  Pearson  Spearman  ICC  MAE_lo  MAE_hi
+ U-Net, area ratio of predicted masks (linear fit)                    False 11.55 14.13  0.05  0.47     0.67      0.64 0.62    9.48   13.76
+                  Area ratio of ground-truth masks                     True 12.15 14.77 11.88  0.94     0.89      0.85 0.74    9.98   14.48
+     Area ratio of ground-truth masks (linear fit)                     True  7.26  8.85 -0.14  0.53     0.89      0.85 0.88    5.85    8.61
+     DCW, percentile classification, resized input                    False 15.48 19.33 -6.10  0.32     0.28      0.24 0.10   12.48   18.74
+      DCW, percentile classification, native crops                    False 15.68 19.13 -3.23  0.43     0.14      0.06 0.04   12.91   18.74
+Watershed counts in GT masks, image-only elevation                     True  2.75  3.44 -0.69  0.51     0.98      0.97 0.98    2.21    3.32
+   Watershed counts in GT masks, network elevation                     True  2.75  3.44 -0.69  0.51     0.98      0.97 0.98    2.21    3.32
+   Fixed-radius watershed (r = 10), predicted maps                    False 10.38 13.48 -4.80  0.32     0.77      0.72 0.75    8.04   12.73
+                                    DCW (proposed)                    False 10.49 13.31  0.40  0.57     0.74      0.69 0.75    8.43   12.69
+                     DCW with linear recalibration                    False 10.78 13.26  0.12  0.53     0.72      0.67 0.68    8.86   12.90
+
+Paired bootstrap (negative = DCW has the lower MAE; significant if the interval excludes 0):
+              comparison  mae_diff  ci_lo  ci_hi  significant
+   DCW minus area_gt_raw     -1.66  -4.55   1.41        False
+   DCW minus area_gt_cal      3.23   0.77   5.63         True
+ DCW minus area_pred_cal     -1.05  -2.67   0.49        False
+  DCW minus fixed_global      0.12  -1.24   1.48        False
+DCW minus dcw_percentile     -5.19  -9.20  -1.40         True
+       DCW minus dcw_cal     -0.29  -1.59   0.90        False
+
+radius ablation (identical network outputs, only the radius rule changes) ...
+  adaptive r=3-15                              exclude_border=False MAE  10.49  r  0.74  median cells   970
+  adaptive r=3-15                              exclude_border=True  MAE  13.33  r  0.72  median cells   337
+  adaptive r=3-10                              exclude_border=False MAE  10.39  r  0.75  median cells  1054
+  adaptive r=3-10                              exclude_border=True  MAE  11.77  r  0.73  median cells   530
+  adaptive r=5-15                              exclude_border=False MAE  10.53  r  0.74  median cells   950
+  adaptive r=5-15                              exclude_border=True  MAE  13.52  r  0.72  median cells   310
+  adaptive r=3-15 + cross-tile suppression     exclude_border=False MAE  10.23  r  0.75  median cells   565
+  adaptive r=3-15 + cross-tile suppression     exclude_border=True  MAE  13.28  r  0.72  median cells   337
+  fixed r=3 (tiled)                            exclude_border=False MAE  10.82  r  0.74  median cells  1472
+  fixed r=3 (tiled)                            exclude_border=True  MAE  10.63  r  0.74  median cells  1155
+  fixed r=5 (tiled)                            exclude_border=False MAE  10.30  r  0.75  median cells  1185
+  fixed r=5 (tiled)                            exclude_border=True  MAE  10.72  r  0.75  median cells   756
+  fixed r=8 (tiled)                            exclude_border=False MAE  10.33  r  0.75  median cells  1038
+  fixed r=8 (tiled)                            exclude_border=True  MAE  11.46  r  0.73  median cells   503
+  fixed r=10 (tiled)                           exclude_border=False MAE  10.36  r  0.75  median cells   973
+  fixed r=10 (tiled)                           exclude_border=True  MAE  11.92  r  0.73  median cells   381
+  fixed r=15 (tiled)                           exclude_border=False MAE  10.70  r  0.74  median cells   871
+  fixed r=15 (tiled)                           exclude_border=True  MAE  15.07  r  0.70  median cells   188
+
+Adaptive vs best fixed radius (paired bootstrap):
+ exclude_border                                 adaptive        best_fixed  mae_adaptive  mae_best_fixed  diff  ci_lo  ci_hi  adaptive_significantly_better
+          False                          adaptive r=3-15 fixed r=5 (tiled)         10.49           10.30  0.19  -0.27   0.66                          False
+          False                          adaptive r=3-10 fixed r=5 (tiled)         10.39           10.30  0.09  -0.19   0.38                          False
+          False                          adaptive r=5-15 fixed r=5 (tiled)         10.53           10.30  0.23  -0.27   0.72                          False
+          False adaptive r=3-15 + cross-tile suppression fixed r=5 (tiled)         10.23           10.30 -0.07  -0.70   0.56                          False
+           True                          adaptive r=3-15 fixed r=3 (tiled)         13.33           10.63  2.70   0.33   4.97                          False
+           True                          adaptive r=3-10 fixed r=3 (tiled)         11.77           10.63  1.15  -0.48   2.77                          False
+           True                          adaptive r=5-15 fixed r=3 (tiled)         13.52           10.63  2.89   0.42   5.22                          False
+           True adaptive r=3-15 + cross-tile suppression fixed r=3 (tiled)         13.28           10.63  2.65   0.28   4.91                          False
+
+figures ...
+RUN SUMMARY (all out-of-fold unless stated)
+cases: 53 | folds: 5 | epochs per fold: 100 | quick_test: False
+ImageNet weights loaded: True
+augmentation notes: none (full augmentation set used)
+
+[Dataset table]
+  n_cases: 53
+  tc_min: 9.0
+  tc_max: 94.0
+  tc_mean: 48.75471698113208
+  tumor_cov_min: 1.4195442199707031
+  tumor_cov_max: 10.371971130371094
+  cell_cov_min: 4.038143157958984
+  cell_cov_max: 13.903427124023438
+  median_instances_gt_masks: 204.0
+  median_instances_dcw: 970.0
+  field_px: (1024, 1024)
+
+[Training]
+  training patches per fold: [222, 227, 241, 226, 239]
+  best epoch per fold (by mean val Dice): [22, 13, 39, 39, 21]
+  lowest val loss per fold: [1.456, 1.489, 1.41, 1.442, 1.422] at epochs [67, 21, 39, 39, 21]
+  best val Dice, tumor head: [0.493, 0.489, 0.439, 0.448, 0.468]  mean 0.467
+  best val Dice, all-nuclei head: [0.519, 0.534, 0.503, 0.531, 0.513]  mean 0.520
+  full-field Dice on held-out cases: tumor 0.440 +/- 0.076, all-nuclei 0.501 +/- 0.046
+
+[DCW headline]
+  MAE 10.49% [8.43, 12.69] | RMSE 13.31% | Pearson 0.745 | Spearman 0.690 | ICC(2,1) 0.747
+  mean signed bias +0.40 points | over-predicted in 30 of 53 cases
+  linear recalibration (fit on all cases, for reference): TC_cal = 0.783 * TC_pred + 10.29
+
+[Five largest DCW errors: id, pathologist, predicted, instances]
+  tr_p050: 31% -> 66.2% (N = 2092)
+  tr_p012: 25% -> 55.8% (N = 622)
+  tr_p048: 58% -> 29.4% (N = 1047)
+  tr_p043: 54% -> 29.3% (N = 887)
+  tr_p026: 26% -> 48.2% (N = 863)
+  smallest instance count in the cohort: tr_p040 with 457
+
+[Where the annotation-assisted rows come from]
+  GT-mask counting, network elevation: MAE 2.75%, absolute errors below 10 points in 53 of 53 cases
+
+[Radius ablation]  see ablation_radius.csv and ablation_paired_tests.csv
+  seeds are dropped near tile edges when exclude_border=True. Median instance count of adaptive r=3-15: 970 (False) vs 337 (True)
+
+DONE in 148.0 min. Files are in /kaggle/working/outputs

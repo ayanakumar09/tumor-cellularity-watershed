@@ -1,0 +1,19 @@
+config,exclude_border,MAE,Pearson,median_cells
+adaptive r=3-15,False,10.49,0.74,970
+adaptive r=3-15,True,13.33,0.72,337
+adaptive r=3-10,False,10.39,0.75,1054
+adaptive r=3-10,True,11.77,0.73,530
+adaptive r=5-15,False,10.53,0.74,950
+adaptive r=5-15,True,13.52,0.72,310
+adaptive r=3-15 + cross-tile suppression,False,10.23,0.75,565
+adaptive r=3-15 + cross-tile suppression,True,13.28,0.72,337
+fixed r=3 (tiled),False,10.82,0.74,1472
+fixed r=3 (tiled),True,10.63,0.74,1155
+fixed r=5 (tiled),False,10.30,0.75,1185
+fixed r=5 (tiled),True,10.72,0.75,756
+fixed r=8 (tiled),False,10.33,0.75,1038
+fixed r=8 (tiled),True,11.46,0.73,503
+fixed r=10 (tiled),False,10.36,0.75,973
+fixed r=10 (tiled),True,11.92,0.73,381
+fixed r=15 (tiled),False,10.70,0.74,871
+fixed r=15 (tiled),True,15.07,0.70,188

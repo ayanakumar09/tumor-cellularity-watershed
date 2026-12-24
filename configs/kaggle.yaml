@@ -1,0 +1,6 @@
+# Same settings as default.yaml, with the dataset paths used on Kaggle.
+gt_excel: "/kaggle/input/d/ayanakumar/paip-2023/PAIP/PAIP2023_Traning masks/3. Tumor_cellularity_mpp.xlsx"
+image_dir: /kaggle/input/d/ayanakumar/paip-2023/PAIP/PAIP2023_Training
+tumor_mask_dir: /kaggle/input/d/ayanakumar/paip-2023/binary_masks/binary_masks/tumor_binary
+nontumor_mask_dir: /kaggle/input/d/ayanakumar/paip-2023/binary_masks/binary_masks/non_tumor_binary
+output_dir: /kaggle/working/outputs

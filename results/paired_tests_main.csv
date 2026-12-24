@@ -1,0 +1,7 @@
+comparison,mae_diff,ci_lo,ci_hi,significant
+DCW minus area_gt_raw,-1.66,-4.55,1.41,False
+DCW minus area_gt_cal,3.23,0.77,5.63,True
+DCW minus area_pred_cal,-1.05,-2.67,0.49,False
+DCW minus fixed_global,0.12,-1.24,1.48,False
+DCW minus dcw_percentile,-5.19,-9.20,-1.40,True
+DCW minus dcw_cal,-0.29,-1.59,0.90,False

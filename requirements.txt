@@ -1,0 +1,13 @@
+torch>=2.3
+torchvision>=0.18
+albumentations>=1.4
+numpy
+pandas
+openpyxl
+scipy
+scikit-image
+scikit-learn
+matplotlib
+Pillow
+joblib
+PyYAML
